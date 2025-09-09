@@ -15,3 +15,4 @@
     > git config user.email "zsomborhajma@gmail.com"
 - az új verzió megstületése:
     > git commit -m "first commit"
+- távoli repo létrehozása(github)
