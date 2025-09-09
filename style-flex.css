@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Asimovian&display=swap');
+
+
+body{
+    max-width: 1200px;
+    margin: 0 auto;
+    font-family: "Asimovian", sans-serif;
+}
+
+nav{
+    background-color: red;
+    height:60px;
+}
+
+
+nav a{
+    height: 20px;
+    width: 80px;
+    background-color: brown;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+}
+
+nav ul{
+    list-style-type: none;
+    display: flex;
+    gap: 5px;
+    padding: 0;
+    align-items: center;
+    height: 60px;
+}
+
+main{
+    background-color: whitesmoke;
+    flex: 3;
+}
+
+aside{
+    margin: 0;
+    background-color: gray;
+    flex: 1;
+}
+
+.content{
+    display: flex;
+    min-height: 100vh;
+}
+
+@media screen and (max-width:550px) {
+    .content{
+        flex-direction: column;
+    }
+    main{
+        order: 1;
+    }
+    aside{
+        order: 2;
+    }
+}
